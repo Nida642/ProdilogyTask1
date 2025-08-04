@@ -1,0 +1,142 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e0e0ff, #f0f0ff);
+  padding: 20px;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  margin: 10px;
+}
+
+input {
+  margin: 10px;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  margin: 20px auto;
+  justify-content: center;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border: 2px solid #ccc;
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cell.x {
+  background-color: pink;
+  color: white;
+}
+
+.cell.o {
+  background-color: lightblue;
+  color: white;
+}
+
+#winnerMessage {
+  font-size: 1.5rem;
+  margin: 20px;
+  color: green;
+}
+
+#historyList {
+  list-style: none;
+  padding: 0;
+}
+
+.confetti {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: gold;
+  animation: fall 2s linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* === Scoreboard Styles === */
+#scoreboardContainer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+#scoreboardContainer h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+#scoreboardContainer table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 300px;
+}
+
+#scoreboardContainer th,
+#scoreboardContainer td {
+  border: 1px solid #999;
+  padding: 10px;
+  font-size: 16px;
+}
+
+#logoBar img {
+  max-width: 150px;
+  margin-bottom: 10px;
+}
+
+/* Loading Spinner */
+.loader {
+  border: 6px solid #eee;
+  border-top: 6px solid #3e8ed0;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin: 20px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+/* Style for the sticky logo container */
+#logoBar {
+  position: sticky;
+  top: 0;  /* Makes it stick to the top */
+  width: 100%;  /* Ensure it spans the full width */
+  background-color: #f1f1f1;  /* Optional: Background color */
+  padding: 10px;  /* Optional: Add padding around the logo */
+  z-index: 1000;  /* Ensure it's above other content */
+  text-align: center;  /* Center the logo */
+}
+
+#logoBar img {
+  width: 180px;  /* Adjust the size of the logo */
+  height: auto;  /* Maintain aspect ratio */
+}

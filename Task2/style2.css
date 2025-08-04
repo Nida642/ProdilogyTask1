@@ -1,0 +1,82 @@
+/* General Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #111;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1f1c2c, #928dab); /* gradient */
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+/* Heading Styles */
+.heading {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: transparent;
+  background-image: linear-gradient(90deg, #00ffd5, #007bff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+  margin-bottom: 30px;
+}
+
+/* Stopwatch Display */
+#display {
+  font-size: 3rem;
+  margin: 20px 0;
+  background: #222;
+  padding: 15px 30px;
+  border-radius: 12px;
+  display: inline-block;
+  letter-spacing: 2px;
+}
+
+/* Buttons */
+.buttons button {
+  padding: 10px 20px;
+  margin: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.buttons button:active {
+  background-color: #0056b3;
+  transform: scale(0.97);
+}
+
+/* Lap List */
+#laps {
+  margin-top: 25px;
+  list-style: none;
+  padding: 0;
+}
+
+#laps li {
+  margin: 6px 0;
+  background: #333;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 1rem;
+}

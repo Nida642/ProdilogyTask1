@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pro Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style3.css" />
+</head>
+<body> 
+
+   <!-- Sticky Logo -->
+  <div id="logoBar" class="sticky-logo" style="text-align: center; margin-top: 20px;">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.udYzXuCqk3hwLgFcO3cHZgHaH8?pid=Api&P=0&h=180" alt="Tic Tac Toe Logo" width="120" />
+  </div>
+
+ 
+
+  <div class="intro-screen" id="introScreen">
+    <h1>🎯 Pro Tic-Tac-Toe</h1>
+    <input type="text" id="playerX" placeholder="Enter Player X Name" required />
+    <input type="text" id="playerO" placeholder="Enter Player O Name" required />
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+ 
+  <div class="game-container" id="gameContainer" style="display: none;">
+    <h2 id="turnInfo"></h2>
+    <div class="board" id="board"></div>
+    <div id="winnerMessage"></div>
+    <button onclick="resetGame()">Play Again</button>
+  </div>
+
+  <div id="scoreboardContainer" style="display: none;">
+  <h3>Scoreboard</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Player</th>
+        <th>Wins</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td id="playerXLabel"></td>
+        <td id="playerXScore">0</td>
+      </tr>
+      <tr>
+        <td id="playerOLabel"></td>
+        <td id="playerOScore">0</td>
+      </tr>
+      <tr>
+        <td>Draws</td>
+        <td id="drawScore">0</td>
+      </tr>
+    </tbody>
+  </table>
+  <button onclick="resetScores()">Reset Scores</button>
+</div>
+
+
+  <audio id="xSound" src="sound1.mp3"></audio>
+  <audio id="oSound" src="sound1.mp3"></audio>
+  <audio id="winSound" src="sound2.mp3"></audio>
+
+  <script src="script3.js"></script>
+</body>
+</html>

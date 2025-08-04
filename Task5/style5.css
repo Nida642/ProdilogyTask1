@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+input, button {
+  margin: 8px;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.weather-card {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #e0f7fa;
+  border-radius: 8px;
+  display: inline-block;
+  min-width: 250px;
+}
