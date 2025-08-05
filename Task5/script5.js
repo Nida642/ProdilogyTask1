@@ -1,4 +1,4 @@
-const apiKey = 'YOUR_API_KEY_HERE'; // Replace with your OpenWeatherMap API key
+const apiKey = 'ee9290d40ec5b66aaa053104812c665a'; // Replace with your OpenWeatherMap API key
 
 function displayWeather(data) {
   const weatherDiv = document.getElementById('weatherResult');
